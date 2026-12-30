@@ -43,10 +43,10 @@ DSH 右侧栏自带工作区文件树。当一个工作区里只有一个项目�
 从 GitHub 安装：
 
 ```sh
-dsh plugin add github:MoreFreeX/dsh-panel-changes
+dsh plugin add github:freemores/dsh-panel-changes
 ```
 
-或在 DSH 应用里：**插件 → 添加插件**，输入 `github:MoreFreeX/dsh-panel-changes`，然后刷新一次页面（`Ctrl+R` / `Cmd+R`），在右侧栏的 `+` 菜单里选择新标签。
+或在 DSH 应用里：**插件 → 添加插件**，输入 `github:freemores/dsh-panel-changes`，然后刷新一次页面（`Ctrl+R` / `Cmd+R`），在右侧栏的 `+` 菜单里选择新标签。
 
 ## 工作原理
 

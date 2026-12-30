@@ -7,11 +7,11 @@
   "author": "MoreFreeX",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/MoreFreeX/dsh-panel-changes.git"
+    "url": "git+https://github.com/freemores/dsh-panel-changes.git"
   },
-  "homepage": "https://github.com/MoreFreeX/dsh-panel-changes#readme",
+  "homepage": "https://github.com/freemores/dsh-panel-changes#readme",
   "bugs": {
-    "url": "https://github.com/MoreFreeX/dsh-panel-changes/issues"
+    "url": "https://github.com/freemores/dsh-panel-changes/issues"
   },
   "keywords": [
     "deepseek-harness",

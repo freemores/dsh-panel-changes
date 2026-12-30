@@ -43,10 +43,10 @@ Clicking a row opens **DSH's native preview**. A PNG shows as an image, a Markdo
 From GitHub:
 
 ```sh
-dsh plugin add github:MoreFreeX/dsh-panel-changes
+dsh plugin add github:freemores/dsh-panel-changes
 ```
 
-Or in the DSH app: **Plugins → Add plugin**, enter `github:MoreFreeX/dsh-panel-changes`, then reload the page once (`Ctrl+R` / `Cmd+R`) and pick the new tabs from the `+` menu of the right sidebar.
+Or in the DSH app: **Plugins → Add plugin**, enter `github:freemores/dsh-panel-changes`, then reload the page once (`Ctrl+R` / `Cmd+R`) and pick the new tabs from the `+` menu of the right sidebar.
 
 ## How it works
 
