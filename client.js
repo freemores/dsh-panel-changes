@@ -165,6 +165,7 @@ window.__ModuleLoader__.load({
           size: file.size,
           state: file.kind,
           rel: file.rel,
+          abs: file.path,
         },
       })), [files])
 
@@ -180,8 +181,9 @@ window.__ModuleLoader__.load({
           ))
         },
         onOpen: (entry) => {
-          const rel = entry?.meta?.rel
-          if (rel) openFile(sessionId, rel)
+          // DSH 的 dsh-resource 文件地址要求绝对路径；旧记录的 meta 没有 abs 时退回 rel。
+          const target = entry?.meta?.abs || entry?.meta?.rel
+          if (target) openFile(sessionId, target)
         },
         canOpen: (entry) => entry?.meta?.state !== 'deleted',
       }), [entries, expanded, sessionId])

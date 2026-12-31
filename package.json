@@ -1,6 +1,6 @@
 {
   "name": "dsh-panel-changes",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Two DeepSeek Harness right-sidebar panels: what the latest turn changed, and everything this session produced — opened in the native preview, so images show as images.",
   "type": "module",
   "license": "MIT",
